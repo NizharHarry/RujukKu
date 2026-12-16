@@ -1,0 +1,70 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Local backups & archives
+_archive/
+*.bak
+*.backup
+*.backup_*
+
+# Backend (Laravel)
+/backend/vendor/
+/backend/node_modules/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+/backend/.env
+/backend/.env.backup
+/backend/.env.production
+/backend/.phpunit.cache/
+/backend/.phpunit.result.cache
+/backend/storage/*.key
+/backend/storage/logs/*.log
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/testing/*
+/backend/storage/framework/views/*
+
+# Mobile (Flutter)
+/mobile/.dart_tool/
+/mobile/.flutter-plugins-dependencies
+/mobile/build/
+/mobile/coverage/
+/mobile/android/app/debug/
+/mobile/android/app/profile/
+/mobile/android/app/release/
+/mobile/ios/Flutter/.last_build_id
+/rujukku_mobile/.dart_tool/
+/rujukku_mobile/.flutter-plugins-dependencies
+/rujukku_mobile/build/
+
+# Data privasi & file lokal (tidak boleh masuk repo publik)
+RujukKu_Database.sql
+*.sql
+.env
+.env.*
+!.env.example
+/backend/storage/app/private/**
+/.playwright-cli/
+/.claude/settings.local.json
+/backend/.impeccable/
+/mobile/android/local.properties
+/mobile/android/key.properties
+*.jks
+*.keystore
+
+# Hasil build aplikasi web (dibuat ulang dengan build-web-app.bat)
+/backend/public/app/
+
+# Folder kosong sisa lama
+/rujukku_mobile/
+
+# Hasil build Android
+/mobile/android/build/
+/mobile/android/.gradle/
+/mobile/**/ephemeral/

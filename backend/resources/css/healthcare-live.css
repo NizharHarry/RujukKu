@@ -1,0 +1,384 @@
+/* =========================================================
+   RUJUKKU - KOMPONEN DATA LANGSUNG (MODAL, DETAIL, NOTIFIKASI)
+   Memakai token warna dari healthcare.css.
+========================================================= */
+
+[data-hc-notice-dot][hidden],
+[data-incoming-badge][hidden],
+.hc-live [hidden] {
+    display: none !important;
+}
+
+/* ---------- Modal (native <dialog>) ---------- */
+
+.hc-modal {
+    /* Preflight Tailwind me-reset margin; kembalikan posisi tengah dialog. */
+    margin: auto;
+    width: min(720px, calc(100vw - 32px));
+    max-height: calc(100vh - 48px);
+    padding: 0;
+    border: 0;
+    border-radius: 22px;
+    background: var(--hc-paper);
+    color: var(--hc-ink);
+    box-shadow: var(--hc-shadow);
+    overflow: hidden;
+}
+
+.hc-modal::backdrop {
+    background: rgba(73, 55, 97, .32);
+    backdrop-filter: blur(2px);
+}
+
+.hc-modal[open] {
+    display: flex;
+    flex-direction: column;
+    animation: hc-modal-in .18s var(--hc-ease);
+}
+
+@keyframes hc-modal-in {
+    from { opacity: 0; transform: translateY(8px) scale(.985); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hc-modal[open] { animation: none; }
+}
+
+.hc-modal__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px 14px;
+    border-bottom: 1px solid var(--hc-line);
+}
+
+.hc-modal__header h2 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.hc-modal__header p {
+    margin: 4px 0 0;
+    color: var(--hc-muted);
+    font-size: .82rem;
+}
+
+.hc-modal__close {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--hc-lavender);
+    color: var(--hc-purple-dark);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.hc-modal__body {
+    padding: 18px 24px;
+    overflow-y: auto;
+}
+
+.hc-modal__footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 14px 24px 18px;
+    border-top: 1px solid var(--hc-line);
+}
+
+.hc-modal .hc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.hc-modal .hc-input,
+.hc-modal .hc-select,
+.hc-modal .hc-textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--hc-line);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--hc-ink);
+    font: inherit;
+    font-weight: 500;
+}
+
+.hc-modal .hc-textarea {
+    min-height: 88px;
+    resize: vertical;
+}
+
+.hc-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 14px;
+}
+
+@media (max-width: 640px) {
+    .hc-modal-grid { grid-template-columns: 1fr; }
+}
+
+.hc-form-error {
+    margin: 0 0 14px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--hc-pink);
+    color: #9b3a62;
+    font-size: .85rem;
+}
+
+/* ---------- Detail rujukan ---------- */
+
+.hc-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 18px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 640px) {
+    .hc-detail-grid { grid-template-columns: 1fr; }
+}
+
+.hc-detail-grid div small {
+    display: block;
+    color: var(--hc-muted);
+    font-size: .74rem;
+    font-weight: 700;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+}
+
+.hc-detail-grid div strong,
+.hc-detail-grid div span {
+    display: block;
+    margin-top: 2px;
+    font-size: .9rem;
+}
+
+.hc-detail-block {
+    margin-bottom: 18px;
+}
+
+.hc-detail-block h3 {
+    margin: 0 0 8px;
+    font-size: .88rem;
+    font-weight: 800;
+}
+
+.hc-detail-block p {
+    margin: 0;
+    font-size: .88rem;
+    line-height: 1.55;
+    white-space: pre-line;
+}
+
+.hc-timeline {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.hc-timeline li {
+    position: relative;
+    padding: 0 0 12px 20px;
+    font-size: .84rem;
+}
+
+.hc-timeline li::before {
+    content: '';
+    position: absolute;
+    left: 3px;
+    top: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--hc-purple);
+}
+
+.hc-timeline li::after {
+    content: '';
+    position: absolute;
+    left: 6.5px;
+    top: 16px;
+    bottom: 0;
+    width: 1px;
+    background: var(--hc-line);
+}
+
+.hc-timeline li:last-child::after {
+    display: none;
+}
+
+.hc-timeline small {
+    display: block;
+    color: var(--hc-muted);
+}
+
+.hc-doc-list {
+    display: grid;
+    gap: 8px;
+}
+
+.hc-doc-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--hc-line);
+    border-radius: 12px;
+    font-size: .84rem;
+}
+
+.hc-doc-row > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.hc-doc-row small {
+    display: block;
+    color: var(--hc-muted);
+}
+
+.hc-doc-row__actions {
+    display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.hc-link-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 9px;
+    background: var(--hc-lavender);
+    color: var(--hc-purple-dark);
+    font-size: .78rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.hc-button--danger {
+    background: var(--hc-pink) !important;
+    color: #9b3a62 !important;
+}
+
+.hc-button[disabled] {
+    opacity: .55;
+    cursor: progress;
+}
+
+/* ---------- Kode aktivasi ---------- */
+
+.hc-activation-code {
+    display: block;
+    margin: 6px 0 10px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--hc-lavender);
+    color: var(--hc-purple-dark);
+    font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-align: center;
+    user-select: all;
+}
+
+/* ---------- Status sinkronisasi & muat ---------- */
+
+.hc-live-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.hc-live-indicator::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #5bb98b;
+    box-shadow: 0 0 0 3px rgba(91, 185, 139, .18);
+}
+
+.hc-live-indicator.is-offline::before {
+    background: #d97a8f;
+    box-shadow: 0 0 0 3px rgba(217, 122, 143, .18);
+}
+
+.hc-table__loading td,
+.hc-loading-row {
+    padding: 28px !important;
+    color: var(--hc-muted);
+    text-align: center;
+}
+
+/* ---------- Notifikasi topbar ---------- */
+
+.hc-notice-readall {
+    padding: 4px 8px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--hc-lavender);
+    color: var(--hc-purple-dark);
+    font-size: .72rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.hc-notice-item.is-unread b::after {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-left: 6px;
+    border-radius: 50%;
+    background: var(--hc-purple);
+    vertical-align: middle;
+}
+
+.hc-notice-item small {
+    display: block;
+    margin-top: 2px;
+    color: var(--hc-muted);
+    font-size: .72rem;
+}
+
+/* ---------- Layanan: tombol aksi ---------- */
+
+.hc-service-item__status {
+    flex-wrap: wrap;
+}
+
+.hc-report-table td,
+.hc-report-table th {
+    white-space: nowrap;
+}
+
+/* ---------- Kode aktivasi pasien ---------- */
+.hc-delivery {
+    margin: 0 0 10px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: .88rem;
+    line-height: 1.5;
+}
+
+.hc-delivery--ok {
+    background: #e8f8ef;
+    color: #116b3c;
+}

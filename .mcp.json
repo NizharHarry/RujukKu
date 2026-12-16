@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "graphify": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-m",
+        "graphify",
+        "mcp",
+        "--project",
+        "."
+      ],
+      "env": {}
+    }
+  }
+}

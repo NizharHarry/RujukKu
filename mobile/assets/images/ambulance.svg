@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg fill="none" viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#E0F7FA"></stop>
+<stop offset="60%" stop-color="#B2EBF2"></stop>
+<stop offset="100%" stop-color="#80DEEA"></stop>
+</linearGradient>
+<linearGradient x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#E8F8FC"></stop>
+<stop offset="100%" stop-color="#BEE7F5"></stop>
+</linearGradient>
+</defs>
+<!-- Subtle Ground Shadow & Road Line -->
+<ellipse cx="120" cy="120" fill="#287FA5" fill-opacity="0.12" rx="86" ry="5.5"></ellipse>
+<line stroke="#B8E1F2" stroke-linecap="round" stroke-width="3" x1="16" x2="224" y1="120" y2="120"></line>
+<!-- Decorative Laurel / Green Leaves Accents -->
+<g opacity="0.85">
+<path d="M18 64C14 62 13 56 16 53C19 50 24 52 25 56C23 60 21 63 18 64Z" fill="#48BB78"></path>
+<path d="M23 72C19 72 17 68 19 65C22 62 26 63 28 67C27 70 25 72 23 72Z" fill="#38A169"></path>
+<path d="M12 75C10 72 11 67 14 66C17 65 20 68 19 72C17 74 14 76 12 75Z" fill="#68D391"></path>
+<path d="M222 60C225 57 229 57 231 60C233 63 231 67 227 68C224 67 221 64 222 60Z" fill="#48BB78"></path>
+<path d="M228 70C231 68 235 69 236 73C235 76 231 78 228 76C226 74 226 71 228 70Z" fill="#68D391"></path>
+</g>
+<!-- Ambulance Body & Chassis Suspension Group -->
+<g>
+<!-- Siren Dome -->
+<rect fill="#1E3A8A" height="4" rx="2" width="16" x="98" y="16"></rect>
+<path d="M100 16C100 11.5 102.7 8 106 8C109.3 8 112 11.5 112 16H100Z" fill="#EF4444" stroke="#1E3A8A" stroke-width="2.5"></path>
+<ellipse cx="104" cy="11" fill="#FFFFFF" fill-opacity="0.6" rx="1.5" ry="2.5"></ellipse>
+<!-- Main White Van Body -->
+<path d="M30 36C30 27.1634 37.1634 20 46 20H138C145.732 20 152 26.268 152 34V42H178C185.8 42 192.8 46.8 195.6 54.1L203 73.5C204.3 77 205 80.7 205 84.4V98C205 101.314 202.314 104 199 104H30V36Z" fill="#FFFFFF" stroke="#1E3A8A" stroke-linejoin="round" stroke-width="3.5"></path>
+<!-- Bumpers -->
+<rect fill="#94A3B8" height="7" rx="3.5" stroke="#1E3A8A" stroke-width="2" width="14" x="24" y="97"></rect>
+<rect fill="#94A3B8" height="7" rx="3.5" stroke="#1E3A8A" stroke-width="2" width="16" x="198" y="97"></rect>
+<!-- Bright Red Stripe -->
+<path d="M30.5 73H152V84H30.5V73Z" fill="#EF4444"></path>
+<path d="M152 73H204V84H152V73Z" fill="#EF4444"></path>
+<line stroke="#1E3A8A" stroke-width="1.8" x1="30" x2="204.5" y1="73" y2="73"></line>
+<line stroke="#1E3A8A" stroke-width="1.8" x1="30" x2="204.5" y1="84" y2="84"></line>
+<!-- Cabin Divider -->
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2.5" x1="152" x2="152" y1="42" y2="103"></line>
+<!-- Side Patient Window -->
+<rect fill="url(#side-window-grad)" height="22" rx="4" stroke="#1E3A8A" stroke-width="2.5" width="22" x="120" y="32"></rect>
+<path d="M123 35L138 35L127 51L123 51Z" fill="#FFFFFF" fill-opacity="0.45"></path>
+<!-- Driver Front Windshield -->
+<path d="M158 48H176C181.5 48 186.2 51.5 188 56.6L192.5 68.5H158V48Z" fill="url(#windshield-grad)" stroke="#1E3A8A" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M164 50H171L163 67H160L164 50Z" fill="#FFFFFF" fill-opacity="0.5"></path>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="175" x2="178" y1="48" y2="68"></line>
+<!-- Front Headlight (Yellow Accent) -->
+<path d="M198 87C201.5 87 204.5 88.5 204.5 91.5C204.5 94.5 201.5 96 198 96H196V87H198Z" fill="#FBBF24" stroke="#1E3A8A" stroke-width="2"></path>
+<circle cx="191" cy="91.5" fill="#F59E0B" r="2"></circle>
+<!-- Handles -->
+<rect fill="#1E3A8A" height="3" rx="1.5" width="8" x="156" y="78"></rect>
+<rect fill="#1E3A8A" height="3" rx="1.5" width="8" x="110" y="78"></rect>
+<!-- Medical Heart Symbol: Red Heart + Clean White Cross -->
+<g>
+<path d="M80 43.5C76 39.5 69.5 39.5 65.5 43.5C61.5 47.5 61.5 54 65.5 58L80 72L94.5 58C98.5 54 98.5 47.5 94.5 43.5C90.5 39.5 84 39.5 80 43.5Z" fill="#EF4444" stroke="#1E3A8A" stroke-linejoin="round" stroke-width="2.8"></path>
+<path d="M78 48.5H82V54H87.5V58H82V63.5H78V58H72.5V54H78V48.5Z" fill="#FFFFFF"></path>
+</g>
+<!-- Wheel Arches -->
+<path d="M53 104C53 92 63 85 75 85C87 85 97 92 97 104" fill="none" stroke="#1E3A8A" stroke-width="3.5"></path>
+<path d="M148 104C148 92 158 85 170 85C182 85 192 92 192 104" fill="none" stroke="#1E3A8A" stroke-width="3.5"></path>
+</g>
+<!-- Rear Wheel Assembly -->
+<g style="transform-origin: 75px 104px;">
+<circle cx="75" cy="104" fill="#0F2A4A" r="17" stroke="#1E3A8A" stroke-width="2"></circle>
+<circle cx="75" cy="104" fill="#E2E8F0" r="10" stroke="#1E3A8A" stroke-width="1.8"></circle>
+<circle cx="75" cy="104" fill="#42C2DC" r="4.5" stroke="#1E3A8A" stroke-width="1.5"></circle>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="75" x2="75" y1="95" y2="98"></line>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="75" x2="75" y1="110" y2="113"></line>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="66" x2="69" y1="104" y2="104"></line>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="81" x2="84" y1="104" y2="104"></line>
+</g>
+<!-- Front Wheel Assembly -->
+<g style="transform-origin: 170px 104px;">
+<circle cx="170" cy="104" fill="#0F2A4A" r="17" stroke="#1E3A8A" stroke-width="2"></circle>
+<circle cx="170" cy="104" fill="#E2E8F0" r="10" stroke="#1E3A8A" stroke-width="1.8"></circle>
+<circle cx="170" cy="104" fill="#42C2DC" r="4.5" stroke="#1E3A8A" stroke-width="1.5"></circle>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="170" x2="170" y1="95" y2="98"></line>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="170" x2="170" y1="110" y2="113"></line>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="161" x2="164" y1="104" y2="104"></line>
+<line stroke="#1E3A8A" stroke-linecap="round" stroke-width="2" x1="176" x2="179" y1="104" y2="104"></line>
+</g>
+</svg>
